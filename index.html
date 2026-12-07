@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Check a sample project manifest against a real Python runtime and its declared files."><title>Demo Doctor | Live demo</title>
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="motion.css">
+<script src="demo.js" defer></script><script src="motion.js" defer></script></head>
+<body class="doctor"><a class="skip" href="#content">Skip to content</a>
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span aria-hidden="true">D</span>Demo Doctor</a>
+<nav aria-label="Project links"><a href="https://feronic77.github.io/project-demos/">All demos</a><a href="https://github.com/Feronic77/demo-doctor">Source</a></nav></div></header>
+<main class="shell" id="content">
+<section class="hero"><div><p class="eyebrow">Developer tooling</p><h1>Setup preflight</h1><p>Check a sample project manifest against a real Python runtime and its declared files.</p></div><p class="runtime" id="runtime-status" role="status">Starting Python</p></section>
+<div class="workspace">
+<section class="surface input-panel"><h2>Sample input</h2><p class="hint">Choose the incomplete manifest to see a missing-file finding, then switch to the ready sample.</p>
+<form data-tool="doctor"><label for="sample">Sample project</label><select id="sample" name="sample"><option value="missing">Project with missing sample CSV</option><option value="ready">Project ready to demo</option></select><div class="actions"><button type="submit">Run preflight</button><button type="reset" class="quiet">Reset sample</button></div></form></section>
+<section class="surface result-panel"><h2>Results</h2><p class="hint">Results are calculated in your browser.</p><div class="result" aria-live="polite" aria-busy="true">Starting Python in your browser…</div></section>
+</div>
+<footer>Python runs locally in this page. These demos use sample records.</footer>
+</main></body></html>

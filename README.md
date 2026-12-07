@@ -1,6 +1,8 @@
 # Demo Doctor
 
-## Browser interface
+[Open the public browser demo](https://feronic77.github.io/demo-doctor/). The demo runs the original Python functions in a browser worker, with synthetic fixtures.
+
+## Local browser interface
 
 Open PowerShell in this repository and run:
 
