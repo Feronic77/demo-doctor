@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Demo Doctor</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+<script src="app.js" defer></script><script src="motion.js" defer></script></head>
+<body><main><header><h1>Demo Doctor</h1><p>Run the Python tool with sample data and inspect the results.</p></header>
+<section id="doctor">
+<div><h2>Demo Doctor</h2><p>Check Python and the files declared by a sample project's manifest.</p><form data-tool="doctor"><label>Sample project<select name="sample"><option value="missing">With a missing CSV</option><option value="ready">Ready to demo</option></select></label><button>Run preflight</button></form></div>
+<div class="result" aria-label="Preflight results" aria-live="polite">Run the preflight to check the selected sample.</div>
+</section>
+</main></body></html>
